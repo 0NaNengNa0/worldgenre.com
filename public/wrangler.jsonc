@@ -1,0 +1,14 @@
+{
+  "name": "worldgenre",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  },
+  // worldgenre.com must be Active in Cloudflare before this is pushed.
+  "routes": [
+    { "pattern": "worldgenre.com", "custom_domain": true },
+    { "pattern": "www.worldgenre.com", "custom_domain": true }
+  ],
+  // Setting routes turns the workers.dev address off by default. Keep it on so old links work.
+  "workers_dev": true
+}
