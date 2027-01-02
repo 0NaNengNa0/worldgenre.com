@@ -1,8 +1,12 @@
-
 {
   "name": "worldgenre",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public"
-  }
+  },
+  "routes": [
+    { "pattern": "worldgenre.com", "custom_domain": true },
+    { "pattern": "www.worldgenre.com", "custom_domain": true }
+  ],
+  "workers_dev": true
 }
